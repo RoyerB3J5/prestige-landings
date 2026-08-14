@@ -1,16 +1,11 @@
----
-import Layout from '../layouts/Layout.astro';
-import Comunidad from '../sections/Comunidad.astro';
-import Earnes from '../sections/Earnes.astro';
-import Hero from '../sections/Hero.astro';
-import Stadistic from '../sections/Stadistic.astro';
-import Videos from '../sections/Videos.astro';
----
-
-<Layout lang="es">
-	<Hero />
-	<Videos />
-	<Earnes />
-	<Stadistic />
-	<Comunidad />
-</Layout>
+<script is:inline>
+  if (typeof window !== 'undefined') {
+    const p = window.location.pathname;
+    // Solo redirigir si la ruta es exactamente "/" o cadena vacía
+    if (p === '/' || p === '') {
+      // Redirige a "/en/", manteniendo query y hash si existen
+      const destino = '/en/' + window.location.search + window.location.hash;
+      window.location.replace(destino);
+    }
+  }
+</script>

@@ -1,12 +1,13 @@
 ---
 // Imports optimizados - solo lo esencial al inicio
 import "../styles/global.css";
-
+type Translations = typeof import("../i18n/en").default;
 export interface Props {
   lang: string;
+  t?: Translations;
 }
 
-const { lang } = Astro.props;
+const { lang, t } = Astro.props;
 ---
 
 <!doctype html>
@@ -23,7 +24,7 @@ const { lang } = Astro.props;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
     <meta name="generator" content={Astro.generator} />
-    <title>Viralidad - Victor Heras</title>
+    <title>Prestige</title>
     <meta
       name="description"
       content="Únete a Viralidad y descubre cómo generar ingresos con nuestro sistema probado. Más de 35 millones de euros generados por nuestra comunidad. Comienza hoy."

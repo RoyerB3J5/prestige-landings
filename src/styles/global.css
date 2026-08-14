@@ -64,8 +64,6 @@
   font-display: swap;
 }
 
-
-
 @theme {
   --font-family: "Georgia", sans-serif;
   --font-title: "Nunito Sans", sans-serif;
@@ -73,10 +71,10 @@
   --font-sergoe: "Segoe UI", sans-serif;
   --color-accent: #f5f5f5;
   --color-primary: #002d63;
-  --color-secondary: #b3ef4b;
+  --color-secondary: #d3ae6a;
   --color-third: #1f78df;
   --color-back: #004096;
-  --color-text: rgba(245, 245, 245, 0.55);
+  --color-text: #fff;
   --breakpoint-xs: 400px;
   --breakpoint-3xl: 106rem;
 }
@@ -88,6 +86,11 @@
 }
 html {
   -webkit-text-size-adjust: 100%;
+}
+
+.back-hero {
+  background:
+    linear-gradient(180deg, #002d15 0%, rgba(0, 8, 0, 0) 100%), #000700;
 }
 
 .container-full {
@@ -140,6 +143,14 @@ html {
   position: relative;
 }
 
+.linear-gradiente {
+  background: linear-gradient(0deg, #000700 0%, #000700 100%);
+}
+
+.linear-gradiente2 {
+  background:
+    linear-gradient(0deg, #002d15 -0.05%, rgba(0, 8, 0, 0) 99.95%), #000700;
+}
 .comu-back::after {
   content: "";
   position: absolute;

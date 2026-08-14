@@ -1,0 +1,15 @@
+---
+type Translations = typeof import("../i18n/en").default;
+type  DescriptionContent = Translations["description"];
+interface Props {
+  content: DescriptionContent;
+}
+const { content } = Astro.props as Props;
+---
+<section class="w-full flex flex-col justify-center items-center relative overflow-hidden h-auto aspect-1440/630 ">
+  <img src="/images/back-section.webp" alt="Description Image" class="w-full h-full object-cover object-center absolute inset-0 " />
+  <div class="container-full flex justify-start items-center">
+    <h2 set:html={content} class="z-10 text-[42px] font-title leading-[120%] font-normal text-white"/>
+  </div>
+  
+</section>
